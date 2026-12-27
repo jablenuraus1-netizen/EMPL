@@ -1,0 +1,31 @@
+{
+  "name": "horalo-clone",
+  "version": "1.0.0",
+  "description": "Full-stack reconstruction of the Horalo time-tracking and workforce dashboard (Vanilla HTML/CSS/JS, Express 4, Node.js built-in node:sqlite).",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js",
+    "seed:reset": "node src/db/seed.js --reset",
+    "build:pages": "node scripts/build-pages.js",
+    "check": "node scripts/verify-static.js",
+    "test": "node --test tests/unit/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1"
+  },
+  "license": "MIT"
+}
